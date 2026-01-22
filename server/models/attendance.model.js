@@ -21,6 +21,9 @@ const attendanceSchema = mongoose.Schema(
         required: true,
       },
     ],
+    attendanceCode: {
+      type: String,
+    },
   },
   {
     timestamps: true,

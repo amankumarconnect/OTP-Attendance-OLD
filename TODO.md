@@ -1,4 +1,5 @@
 Next steps
+
 <!-- Features -->
 
 1. present csv, absent csv (send to email)
@@ -24,7 +25,7 @@ Next steps
 
 1. What if a faculty clicks on a link of other faculty's class and take attendance? Or a student sends data to a faculty route using postman?
 2. Can anybody create a class in name of other faculty?
-2. If a student is not part of a class, can he still mark present in that?
+3. If a student is not part of a class, can he still mark present in that?
 
 <!-- Challenges -->
 
@@ -38,10 +39,10 @@ Next steps
 <!-- Doubts -->
 
 1. what if we delete a student from a class but not from previous attendance records?
-Should i use objectID or userID? 
+   Should i use objectID or userID?
 1. how will frontned send the data and we fetch it from the model if we are using objectID - how will frontend send the user object?
-2. if frontend send userID, how will we match it with user object in the model?
-what's the meaning of objectID
+1. if frontend send userID, how will we match it with user object in the model?
+   what's the meaning of objectID
 
 <!-- Optimizations -->
 
@@ -50,5 +51,4 @@ what's the meaning of objectID
 
 <!-- Up-Next -->
 
-1. different models
-2. security things
+1. Routes - Backend only

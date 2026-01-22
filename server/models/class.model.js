@@ -19,12 +19,6 @@ const classSchema = mongoose.Schema(
         ref: "User",
       },
     ],
-    attendanceDate: {
-      type: Date,
-    },
-    attendanceCode: {
-      type: String,
-    },
   },
   {
     timestamps: true,

@@ -5,12 +5,18 @@
   "main": "index.js",
   "scripts": {
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "prepare": "husky install"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.7",
     "prettier": "3.7.3"
+  },
+  "lint-staged": {
+    "*.{js,css,md,jsx,json,ts,tsx}": "prettier --write"
   }
 }
